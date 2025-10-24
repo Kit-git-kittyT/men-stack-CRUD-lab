@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit <%planet.name%></title>
+</head>
+<body>
+    <h1>Edit <%= planet.name %></h1>
+    <form action="/planets/<%=planet._id%>?_method=PUT" method="POST">
+      <label for="name" >Name:</label>
+      <input type="text" name="name" id="name" value="<%=planet.name%>"/>
+  
+      <label for="moons">Number of Moons:</label>
+      <input value="<%=planet.moons%>" type="text" name="moons" id="moons" />
+      <label for="description">Description</label>
+      <input value="<%=planet.description%>" type="text" name="description" id="description" />
+  
+      <button type="submit">Update planet</button>
+    </form>
+    <a href="/planets">Back to Fruits</a>
+</body>
+</html>
